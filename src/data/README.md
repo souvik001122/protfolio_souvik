@@ -1,0 +1,1 @@
+This folder contains simple project metadata consumed by the site. Replace entries in `projects.ts` with your real projects and images.
